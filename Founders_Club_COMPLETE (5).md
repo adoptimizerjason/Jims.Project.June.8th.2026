@@ -136,12 +136,12 @@ This single file compiles every working document for the project:
 
 <sub>[↑ Back to Table of Contents](#table-of-contents)</sub>
 
-*The case for why Blue Diamond Hill is the strongest high-end parcel in Las Vegas — and the honest counterweight a sophisticated buyer will test it against.*
+*The case for why Blue Diamond Hill is the strongest high-end parcel in Las Vegas and the honest counterweight a sophisticated buyer will test it against.*
 
-> **A note on “33” (for the Rhodes presentation):** The community itself is large — ~2,000 acres, ~3,500 homes, a full range of home types, $1M–$30M. “The Founders 33” is a *proposed* number for the top invitation-only ridgeline tier only — the scarcity engine that headlines the launch, not the size of the development. The 33 figure is a recommendation for Jim Rhodes to confirm or adjust; every “never more” claim attaches to the founding tier, never to the community.
+> **A note on “33” (for the Rhodes presentation):** The community itself is large — ~2,000 acres, ~3,500 homes, a full range of home types, $1M–$30M. “The Founders 33” is a *proposed* number for the top invitation-only ridgeline tier only the scarcity engine that headlines the launch, not the size of the development. The 33 figure is a recommendation for Jim Rhodes to confirm or adjust; every “never more” claim attaches to the founding tier, never to the community.
 
 ## 0.1 The One-Sentence Case
-This is the last great ridge above Las Vegas whose view is protected by the federal government — a permanently unbuildable panorama of Red Rock on one side and the Strip skyline on the other, at an elevation no established competitor can match. You are not selling a lot; you are selling a view that the government guarantees stays empty forever.
+This is the last great ridge above Las Vegas whose view is protected by the federal government A permanently unbuildable panorama of Red Rock on one side and the Strip skyline on the other, at an elevation no established competitor can match. You are not selling a lot; you are selling a view that the government guarantees stays empty forever.
 
 ## 0.2 The Five Reasons
 
@@ -153,7 +153,7 @@ This is the last great ridge above Las Vegas whose view is protected by the fede
 
 **4. The market is peaking in your favor.** 2026 is the strongest luxury market on record in Las Vegas (469 closings over $1M YTD, +16% YoY), and the CA/WA tax-migration wave that fuels it is accelerating. The launch lands into a rising tide.
 
-**5. The history, told right, is an asset.** Twenty years of conflict ended in a settled, entitled, fully scrutinized site (the $80M 2024 Clark County settlement). That resolved fight is *permanence proven in court* — the same story as the view. The battles other hilltop sites still have ahead of them are, for this land, finished.
+**5. The history, told right, is an asset.** Twenty years of conflict ended in a settled, entitled, fully scrutinized site (the $80M 2024 Clark County settlement). That resolved fight is *permanence proven in court* the same story as the view. The battles other hilltop sites still have ahead of them are, for this land, finished.
 
 ## 0.3 The Honest Counterweight
 The same things that make the site spectacular are why it took 20 years and an $80M settlement to entitle. Access is essentially a single road up a hill (the reason the helicopter arrival matters so much). The Save Red Rock history is public and will resurface at any public hearing. And it is unbuilt — no homes, no clubhouse, no track record yet. So the accurate framing is not "objectively the best land in Las Vegas" as a settled fact; it is **the best view-and-permanence play in the valley, with execution risk that this plan is built to manage.** That distinction is what keeps the pitch credible with the exact buyers being courted.
